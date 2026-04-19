@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🐾 My Cute Tech Blog ✨</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="header-content">
+      <h1><a href="#" id="home-link">🌈 Nalae's Tech Blog ☁️</a></h1>
+      <p class="subtitle">Welcome to my super cute daily logs!</p>
+    </div>
+  </header>
+  <main>
+    <!-- Post List Section -->
+    <section id="post-list" class="container">
+      <div id="loading-spinner" class="hidden">Loading posts... 🍒</div>
+      <ul id="post-list-ul">
+        <!-- List items will be injected here -->
+      </ul>
+    </section>
+
+    <!-- Post Viewer Section -->
+    <section id="post-viewer" class="container hidden">
+      <button id="back-button">🌸 목록으로 돌아가기 🌸</button>
+      <article id="post-content">
+        <!-- Rendered Markdown will appear here -->
+      </article>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
